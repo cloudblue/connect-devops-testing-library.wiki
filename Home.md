@@ -1,1 +1,1 @@
-Welcome to the connect-devops-testing-library wiki!
+Welcome to the Connect DevOps Testing Library wiki!
